@@ -1,0 +1,6 @@
+{
+  "tolerance": 1,
+  "from": "2019-01-02",
+  "to": "2026-12-23",
+  "causes": ["wrong security", "late trade", "position typo", "wrong sign", "duplicate trade", "digits swapped", "missing trade"]
+}
